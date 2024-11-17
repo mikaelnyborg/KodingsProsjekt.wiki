@@ -14,11 +14,11 @@
 
 ---
 ### Test 2: Sende inn rapport
-1.Logg inn med eksisterende bruker.
-2.Naviger til kartinnsendings siden???
-3.Marker i kartet hva som skal innmeldes
-4.Beskriv innsendingen.
-* 5.Trykk på send inn.
+1. Logg inn med eksisterende bruker.
+2. Naviger til siden for å sende inn rapporter.
+3. Marker i kartet hva som skal innmeldes
+4. Beskriv innsendingen.
+5.Trykk på send inn.
 
 **Forventet resultat:**
 - Innsendt rapport lagres i databasen. 
@@ -29,13 +29,14 @@
 
 ---
 
-### Test 3: Registrere bruker med feil/ugyldig epost
+### Test 3: Registrere bruker med feil/ugyldig e-post
 1.Naviger til registeringssiden
-2.Fyll ut registreringsskjema med ugyldig epost (eks. ugyldigepost.com) og et gyldig epost
+2.Fyll ut registreringsskjema med ugyldig e-post (eks. ugyldigepost.com) og et gyldig passord.
 3.Klikk på registrer knappen
 
 **Forventet resultat:**
-Det vil bli vist en feilmelding som informerer om at eposten ikke er gyldig.
+- Det vil bli vist en feilmelding som informerer om at eposten ikke er gyldig.
+- Brukeren må fylle ut e-post feltet på nytt.
 
 **Faktisk resultat:** 
 - Oppdateres med resultat etter testen kjøres.
