@@ -42,7 +42,7 @@
 - Oppdateres med resultat etter testen kjøres.
 
 ---
-##Test 4: Rediger innsendt rapport
+### Test 4: Rediger innsendt rapport
 1. Log inn
 2. Naviger til oversikt over innsendte rapporter
 3. Trykk på "rediger" knappen
@@ -58,7 +58,7 @@
 - Oppdateres med resultat etter testen kjøres.
 
 ---
-### test 5: Logg inn som administrator og vis detaljer til rapport
+### Test 5: Logg inn som administrator og vis detaljer til rapport
 1. Naviger til Logg inn siden
 2. Logg in med eksisterende administrator bruker:
 - E-post: admin@admin.com
