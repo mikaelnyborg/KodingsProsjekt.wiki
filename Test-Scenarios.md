@@ -30,9 +30,9 @@
 ---
 
 ### Test 3: Registrere bruker med feil/ugyldig e-post
-1.Naviger til registeringssiden
-2.Fyll ut registreringsskjema med ugyldig e-post (eks. ugyldigepost.com) og et gyldig passord.
-3.Klikk på registrer knappen
+1. Naviger til registeringssiden
+2. Fyll ut registreringsskjema med ugyldig e-post (eks. ugyldigepost.com) og et gyldig passord.
+3. Klikk på registrer knappen
 
 **Forventet resultat:**
 - Det vil bli vist en feilmelding som informerer om at eposten ikke er gyldig.
