@@ -2,4 +2,4 @@
 
 Welcome to the KodingsProsjekt wiki!
 
-[Test Scenarios](Test Scenarios)
+[Test Scenarios](Test%20Scenarios)
