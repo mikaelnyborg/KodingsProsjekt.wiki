@@ -1,5 +1,6 @@
 # Test av applikasjon
 
+## Manuell testing
 Gjennom utviklingen av applikasjonen har det blitt utført manuell testing kontinuerlig. Hver gang nye funksjoner har blitt implementert, har applikasjonen blitt testet for følgende:
 
 - Den nye funksjonen fungerer som forventet.
@@ -26,3 +27,16 @@ Testet ved å lage en testbruker som sender inn rapporter med ulike kart. Funksj
 
 ### **Status og prioritering**  
 Funksjonaliteten ble testet ved å logge inn som admin/saksbehandler og se på utdypende detaljer for en innsendt rapport. En ny status og prioritering ble valgt og rapporten ble oppdatert. Endringen ble verifisert ved å se den oppdaterte statusen i oversikten til admin/saksbehandler, og ved å logge inn som testbrukeren som sendte inn rapporten for å se den nye statusen på rapporten. Testet både som admin og som saksbehandler.
+
+
+## Unit tester
+For å teste de ulike metodene i de Controllerne ble det laget unit tester, hvor hver test verifiserer om en spesifikk funksjon fungerer som forventet. Det er noen metoder hvor det ikke ble produsert unit tester som fungerer, i disse tilfellene ble det benyttet mer manuell testing for å verifisere funksjonalitet. 
+
+### Metoder uten unit test:
+#### CaseworkerController
+- `Userlist`
+- `update priority and status`
+
+#### GeoChangesController
+- `Create`
+
